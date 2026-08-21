@@ -1,0 +1,259 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: WORK.import
+Observations:  20
+Variables:     4
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  Days       Num      8          
+  2  Egg        Num      8          
+  3  Group     Char     24          
+  4  Status     Num      8          
+
+-------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: WORK.query
+Observations:  20
+Variables:     4
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  Days       Num      8          
+  2  Egg        Num      8          
+  3  Group     Char     24          
+  4  Status     Num      8          
+
+-------------------------------------------------------------------------------
+
+
+  Obs  LIBNAME  MEMNAME  MEMLABEL  TYPEMEM    NAME  TYPE  LENGTH  VARNUM  LABEL  FORMAT  FORMATL  FORMATD  INFORMAT  INFORML  INFORMD  JUST  NPOS  NOBS  ENGINE  CRDATE  MODATE  DELOBS  IDXUSAGE  MEMTYPE  IDXCOUNT  PROTECT  FLAGS  COMPRESS  REUSE  SORTED  SORTEDBY  CHARSET  COLLATE  NODUPKEY  NODUPREC  ENCRYPT  POINTOBS  GENMAX  GENNUM  GENNEXT  TRANSCOD
+    1  WORK     QUERY                       Days       1       8       3                       0        0                  0        0     .     .    20  V9           .       .       0  NONE      DATA            0                  NO        NO          .         .                                        NO       YES            .       .        .  NO
+    2  WORK     QUERY                       Egg        1       8       1                       0        0                  0        0     .     .    20  V9           .       .       0  NONE      DATA            0                  NO        NO          .         .                                        NO       YES            .       .        .  NO
+    3  WORK     QUERY                       Group      2      24       2                       0        0                  0        0     .     .    20  V9           .       .       0  NONE      DATA            0                  NO        NO          .         .                                        NO       YES            .       .        .  NO
+    4  WORK     QUERY                       Status     1       8       4                       0        0                  0        0     .     .    20  V9           .       .       0  NONE      DATA            0                  NO        NO          .         .                                        NO       YES            .       .        .  NO
+
+
+Stratum 1: Group = S50@MOI10^5
+
+
+                             Product-Limit Survival Estimates                              
+
+    Days            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -------------  -----------
+  0.0000              1.0000    0.0000                   0.0000              0           10
+  1.0000              0.9000    0.1000                   0.0949              1            9
+  2.0000                                                                     2            8
+  2.0000              0.7000    0.3000                   0.1449              3            7
+  3.0000              0.6000    0.4000                   0.1549              4            6
+  3.0000  *                                                                  4            5
+  4.0000              0.4800    0.5200                   0.1640              5            4
+  5.0000  *                                                                  5            3
+  5.0000  *                                                                  5            2
+  6.0000  *                                                                  5            1
+  6.0000  *                                                                  5            0
+
+  NOTE: The marked survival times are censored observations.
+
+                        Quartile Estimates                        
+
+                                          95% Confidence Interval
+    Percent  Point Estimate  Transform         [Lower       Upper)
+-----------  --------------  -----------  -----------  -----------
+         75               .  LOGLOG             4.000            .
+         50           4.000  LOGLOG             1.000            .
+         25           2.000  LOGLOG             1.000        4.000
+
+    Mean  Standard Error
+--------  --------------
+   3.200           0.381
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+Stratum 2: Group = S50@MOI10^6
+
+
+                             Product-Limit Survival Estimates                              
+
+    Days            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -------------  -----------
+  0.0000              1.0000    0.0000                   0.0000              0           10
+  1.0000                                                                     1            9
+  1.0000              0.8000    0.2000                   0.1265              2            8
+  2.0000                                                                     3            7
+  2.0000                                                                     4            6
+  2.0000              0.5000    0.5000                   0.1581              5            5
+  3.0000              0.4000    0.6000                   0.1549              6            4
+  3.0000  *                                                                  6            3
+  4.0000  *                                                                  6            2
+  5.0000  *                                                                  6            1
+  6.0000  *                                                                  6            0
+
+  NOTE: The marked survival times are censored observations.
+
+                        Quartile Estimates                        
+
+                                          95% Confidence Interval
+    Percent  Point Estimate  Transform         [Lower       Upper)
+-----------  --------------  -----------  -----------  -----------
+         75               .  LOGLOG             2.000            .
+         50           2.500  LOGLOG             1.000            .
+         25           2.000  LOGLOG             1.000        3.000
+
+    Mean  Standard Error
+--------  --------------
+   2.300           0.271
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+       Summary of the Number of Censored and Uncensored Values       
+
+ Stratum  Group           Total    Failed  Censored  Percent Censored
+--------  -----------  --------  --------  --------  ----------------
+       1  S50@MOI10^5        10         5         5             50.00
+       2  S50@MOI10^6        10         6         4             40.00
+   Total                     20        11         9             45.00
+
+   Rank Statistics   
+
+Group        Log-Rank
+-----------  --------
+S50@MOI10^5   -0.9387
+S50@MOI10^6    0.9387
+
+Covariance Matrix for the Log-Rank Statistics
+
+Group        S50@MOI10^5  S50@MOI10^6
+-----------  -----------  -----------
+S50@MOI10^5       2.2816      -2.2816
+S50@MOI10^6      -2.2816       2.2816
+
+Test of Equality over Strata (Adjustment: SIDAK)
+
+Test      Chi-Square        DF  Pr > Chi-Square
+--------  ----------  --------  ---------------
+Log-Rank      0.3862         1           0.5343
+
+
+Stratum 1: Group = S50@MOI10^5
+
+
+                             Product-Limit Survival Estimates                              
+
+    Days            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -------------  -----------
+  0.0000              1.0000    0.0000                   0.0000              0           10
+  1.0000              0.9000    0.1000                   0.0949              1            9
+  2.0000                                                                     2            8
+  2.0000              0.7000    0.3000                   0.1449              3            7
+  3.0000              0.6000    0.4000                   0.1549              4            6
+  3.0000  *                                                                  4            5
+  4.0000              0.4800    0.5200                   0.1640              5            4
+  5.0000  *                                                                  5            3
+  5.0000  *                                                                  5            2
+  6.0000  *                                                                  5            1
+  6.0000  *                                                                  5            0
+
+  NOTE: The marked survival times are censored observations.
+
+                        Quartile Estimates                        
+
+                                          95% Confidence Interval
+    Percent  Point Estimate  Transform         [Lower       Upper)
+-----------  --------------  -----------  -----------  -----------
+         75               .  LOGLOG             4.000            .
+         50           4.000  LOGLOG             1.000            .
+         25           2.000  LOGLOG             1.000        4.000
+
+    Mean  Standard Error
+--------  --------------
+   3.200           0.381
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+Stratum 2: Group = S50@MOI10^6
+
+
+                             Product-Limit Survival Estimates                              
+
+    Days            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -------------  -----------
+  0.0000              1.0000    0.0000                   0.0000              0           10
+  1.0000                                                                     1            9
+  1.0000              0.8000    0.2000                   0.1265              2            8
+  2.0000                                                                     3            7
+  2.0000                                                                     4            6
+  2.0000              0.5000    0.5000                   0.1581              5            5
+  3.0000              0.4000    0.6000                   0.1549              6            4
+  3.0000  *                                                                  6            3
+  4.0000  *                                                                  6            2
+  5.0000  *                                                                  6            1
+  6.0000  *                                                                  6            0
+
+  NOTE: The marked survival times are censored observations.
+
+                        Quartile Estimates                        
+
+                                          95% Confidence Interval
+    Percent  Point Estimate  Transform         [Lower       Upper)
+-----------  --------------  -----------  -----------  -----------
+         75               .  LOGLOG             2.000            .
+         50           2.500  LOGLOG             1.000            .
+         25           2.000  LOGLOG             1.000        3.000
+
+    Mean  Standard Error
+--------  --------------
+   2.300           0.271
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+       Summary of the Number of Censored and Uncensored Values       
+
+ Stratum  Group           Total    Failed  Censored  Percent Censored
+--------  -----------  --------  --------  --------  ----------------
+       1  S50@MOI10^5        10         5         5             50.00
+       2  S50@MOI10^6        10         6         4             40.00
+   Total                     20        11         9             45.00
+
+        Rank Statistics        
+
+Group        Log-Rank  Wilcoxon
+-----------  --------  --------
+S50@MOI10^5   -0.9387  -20.0000
+S50@MOI10^6    0.9387   20.0000
+
+Covariance Matrix for the Log-Rank Statistics
+
+Group        S50@MOI10^5  S50@MOI10^6
+-----------  -----------  -----------
+S50@MOI10^5       2.2816      -2.2816
+S50@MOI10^6      -2.2816       2.2816
+
+Covariance Matrix for the Wilcoxon Statistics
+
+Group        S50@MOI10^5  S50@MOI10^6
+-----------  -----------  -----------
+S50@MOI10^5     617.0574    -617.0574
+S50@MOI10^6    -617.0574     617.0574
+
+Test of Equality over Strata (Adjustment: BONFERRONI)
+
+Test      Chi-Square        DF  Pr > Chi-Square
+--------  ----------  --------  ---------------
+Log-Rank      0.3862         1           0.5343
+Wilcoxon      0.6482         1           0.4207
+

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-21T04:40:00Z",
+  "_captured_run_id": "r_a621466061ce4666992b8fe520a99c72",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: STYLE template 'styles.phil' has been stored (15 elements).",
+    "NOTE: Read 20 rows from DATALINES.",
+    "NOTE: PROC CONTENTS completed: 20 observations, 9 variables",
+    "NOTE: PROC PRINT completed: 20 observations printed, 9 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

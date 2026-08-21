@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_freq_salmonella_prevalence",
+  "source_file": "Chapter 3/frequency_analysis.sas",
+  "source_blob_sha": "3cae513567156ff2a9f182be1fe587ef0d5591c2",
+  "source_commit": "518a8b9ab5dc7c4e0c2ebee74a93c985904132b3",
+  "notes": "Cross-tabulates Salmonella-positive status against Year/Season/Facility/Region/serogroup/Species from an environmental-surveillance dataset (PROC FREQ + ODS RTF + PROC CONTENTS/PRINT). Original PROC IMPORT read an author-local XLSX; replaced with an inline DATALINES block shaped like the dissertation's environmental-surveillance table. SAS-Studio-only %web_open_table/%web_drop_table macros dropped (no meaning outside that IDE). ODS RTF path made relative. proc template style=Phil (from the original file) kept verbatim since the ODS RTF step references it. PROC FREQ table statement, PROC CONTENTS, PROC PRINT unmodified from the author's script."
+}
