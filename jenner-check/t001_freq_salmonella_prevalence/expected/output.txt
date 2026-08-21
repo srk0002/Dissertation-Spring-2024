@@ -1,0 +1,207 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: WORK.import
+Observations:  20
+Variables:     9
+
+Variables (in alphabetical order):
+
+  #  Variable               Type    Len  Format  Label
+---  ---------------------  ----  -----  ------  -----
+  1  Facility               Char     12          
+  2  Region                 Char     12          
+  3  Salmonella_Positive    Char      3          
+  4  Salmonella_serogroup1  Char     12          
+  5  Salmonella_serogroup2  Char     12          
+  6  Salmonella_serogroup3  Char     12          
+  7  Season                 Char      6          
+  8  Species                Char     20          
+  9  Year                    Num      8          
+
+-------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+Table of Year by Salmonella_Positive
+
+Frequency
+Percent
+
+Year |        No |       Yes |      Total
+-----+-----------+-----------+-----------
+2021 |         3 |         3 |          6
+     |     15.00 |     15.00 |      30.00
+-----+-----------+-----------+-----------
+2022 |         3 |         3 |          6
+     |     15.00 |     15.00 |      30.00
+-----+-----------+-----------+-----------
+2023 |         4 |         4 |          8
+     |     20.00 |     20.00 |      40.00
+-----+-----------+-----------+-----------
+Total |        10 |        10 |         20
+     |     50.00 |     50.00 |     100.00
+
+
+Table of Season by Salmonella_Positive
+
+Frequency
+Percent
+
+Season |        No |       Yes |      Total
+-------+-----------+-----------+-----------
+Fall   |         3 |         3 |          6
+       |     15.00 |     15.00 |      30.00
+-------+-----------+-----------+-----------
+Spring |         2 |         2 |          4
+       |     10.00 |     10.00 |      20.00
+-------+-----------+-----------+-----------
+Summer |         3 |         3 |          6
+       |     15.00 |     15.00 |      30.00
+-------+-----------+-----------+-----------
+Winter |         2 |         2 |          4
+       |     10.00 |     10.00 |      20.00
+-------+-----------+-----------+-----------
+Total  |        10 |        10 |         20
+       |     50.00 |     50.00 |     100.00
+
+
+Table of Facility by Salmonella_Positive
+
+Frequency
+Percent
+
+Facility |        No |       Yes |      Total
+---------+-----------+-----------+-----------
+Barn1    |         2 |         4 |          6
+         |     10.00 |     20.00 |      30.00
+---------+-----------+-----------+-----------
+Barn2    |         4 |         2 |          6
+         |     20.00 |     10.00 |      30.00
+---------+-----------+-----------+-----------
+Pasture1 |         1 |         4 |          5
+         |      5.00 |     20.00 |      25.00
+---------+-----------+-----------+-----------
+Pasture2 |         3 |         0 |          3
+         |     15.00 |      0.00 |      15.00
+---------+-----------+-----------+-----------
+Total    |        10 |        10 |         20
+         |     50.00 |     50.00 |     100.00
+
+
+Table of Region by Salmonella_Positive
+
+Frequency
+Percent
+
+Region |        No |       Yes |      Total
+-------+-----------+-----------+-----------
+North  |         2 |         8 |         10
+       |     10.00 |     40.00 |      50.00
+-------+-----------+-----------+-----------
+South  |         8 |         2 |         10
+       |     40.00 |     10.00 |      50.00
+-------+-----------+-----------+-----------
+Total  |        10 |        10 |         20
+       |     50.00 |     50.00 |     100.00
+
+
+Table of Salmonella_serogroup1 by Salmonella_Positive
+
+Frequency
+Percent
+
+Salmonella_serogroup1 |        No |       Yes |      Total
+----------------------+-----------+-----------+-----------
+Muenster              |         0 |         4 |          4
+                      |      0.00 |     40.00 |      40.00
+----------------------+-----------+-----------+-----------
+Newport               |         0 |         6 |          6
+                      |      0.00 |     60.00 |      60.00
+----------------------+-----------+-----------+-----------
+Total                 |         0 |        10 |         10
+                      |      0.00 |    100.00 |     100.00
+
+Frequency Missing
+-----------------
+  Salmonella_serogroup1 . by Salmonella_Positive No = 10
+
+
+Table of Salmonella_serogroup2 by Salmonella_Positive
+
+Frequency
+Percent
+
+Salmonella_serogroup2 |        No |       Yes |      Total
+----------------------+-----------+-----------+-----------
+Muenster              |         0 |         1 |          1
+                      |      0.00 |     33.33 |      33.33
+----------------------+-----------+-----------+-----------
+Newport               |         0 |         1 |          1
+                      |      0.00 |     33.33 |      33.33
+----------------------+-----------+-----------+-----------
+Typhimurium           |         0 |         1 |          1
+                      |      0.00 |     33.33 |      33.33
+----------------------+-----------+-----------+-----------
+Total                 |         0 |         3 |          3
+                      |      0.00 |    100.00 |     100.00
+
+Frequency Missing
+-----------------
+  Salmonella_serogroup2 . by Salmonella_Positive No = 10
+  Salmonella_serogroup2 . by Salmonella_Positive Yes = 7
+
+
+Table of Salmonella_serogroup3 by Salmonella_Positive
+
+Frequency
+
+Salmonella_serogroup3 |        No |       Yes |      Total
+----------------------+-----------+-----------+-----------
+Total                 |         0 |         0 |          0
+
+Frequency Missing
+-----------------
+  Salmonella_serogroup3 . by Salmonella_Positive No = 10
+  Salmonella_serogroup3 . by Salmonella_Positive Yes = 10
+
+
+Table of Species by Salmonella_Positive
+
+Frequency
+Percent
+
+Species |        No |       Yes |      Total
+--------+-----------+-----------+-----------
+Bovine  |         6 |         9 |         15
+        |     30.00 |     45.00 |      75.00
+--------+-----------+-----------+-----------
+Equine  |         4 |         1 |          5
+        |     20.00 |      5.00 |      25.00
+--------+-----------+-----------+-----------
+Total   |        10 |        10 |         20
+        |     50.00 |     50.00 |     100.00
+
+  Obs  Year  Season  Facility  Region  Salmonella_serogroup1  Salmonella_serogroup2  Salmonella_serogroup3  Species  Salmonella_Positive
+    1  2021  Summer  Barn1     North   Newport                                                              Bovine   Yes
+    2  2021  Summer  Barn1     North                                                                        Bovine   No
+    3  2021  Fall    Barn2     North   Muenster                                                             Bovine   Yes
+    4  2021  Fall    Barn2     South                                                                        Equine   No
+    5  2021  Winter  Pasture1  South   Newport                Typhimurium                                   Bovine   Yes
+    6  2021  Winter  Pasture1  South                                                                        Bovine   No
+    7  2022  Spring  Barn1     North   Muenster                                                             Bovine   Yes
+    8  2022  Spring  Barn2     South                                                                        Equine   No
+    9  2022  Summer  Pasture1  North   Newport                                                              Bovine   Yes
+   10  2022  Summer  Pasture2  South                                                                        Bovine   No
+   11  2022  Fall    Barn1     North   Muenster               Newport                                       Bovine   Yes
+   12  2022  Fall    Barn2     South                                                                        Equine   No
+   13  2023  Winter  Pasture1  North   Newport                                                              Bovine   Yes
+   14  2023  Winter  Pasture2  South                                                                        Bovine   No
+   15  2023  Spring  Barn1     North   Muenster                                                             Bovine   Yes
+   16  2023  Spring  Barn2     South                                                                        Equine   No
+   17  2023  Summer  Pasture1  North   Newport                Muenster                                      Bovine   Yes
+   18  2023  Summer  Pasture2  South                                                                        Bovine   No
+   19  2023  Fall    Barn1     North                                                                        Bovine   No
+   20  2023  Fall    Barn2     South   Newport                                                              Equine   Yes
+

@@ -1,0 +1,23 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC TEMPLATE 0 template(s)
+
+NOTE: STYLE template 'styles.phil' has been stored (15 elements).
+NOTE:   Parent: styles.statistical
+NOTE: DATA WORK.import
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote WORK.import (20 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=WORK.import
+
+NOTE: PROC CONTENTS completed: 20 observations, 9 variables
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: ODS RTF: wrote report to /tmp/work/r_a621466061ce4666992b8fe520a99c72/freq_anal.rtf.
+NOTE: PROC PRINT data=WORK.import
+
+NOTE: PROC PRINT completed: 20 observations printed, 9 variables

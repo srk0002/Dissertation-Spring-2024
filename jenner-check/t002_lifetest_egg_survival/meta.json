@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_lifetest_egg_survival",
+  "source_file": "Chapter 3/survival_analysis_kaplain_mayer_egg_embryo.sas",
+  "source_blob_sha": "a909d3f3afac757abfceb0c04b708832d4e9ece8",
+  "source_commit": "518a8b9ab5dc7c4e0c2ebee74a93c985904132b3",
+  "notes": "Kaplan-Meier survival analysis (PROC LIFETEST, log-rank + Wilcoxon tests, Sidak/Bonferroni-adjusted) comparing egg/embryo survival between two Salmonella challenge groups, from the dissertation's chicken embryo lethality assay chapter. Original PROC IMPORT read an author-local XLSX (2023_september_26.xlsx, sheet Sheet2); replaced with an inline DATALINES block shaped like the dissertation's Egg/Group/Days/Status columns. SAS-Studio-only %web_open_table/%web_drop_table macros dropped. The author's %ProvideSurvivalMacros / %CompileSurvivalTemplates macro library (SAS's own Sample Library 'TEMPLFT' PROC LIFETEST Kaplan-Meier template) is kept defined verbatim, but its two invocations that recompile the custom ODS plot-styling template are commented out with an explanatory note -- they trip a Jenner PROC TEMPLATE / Graph Template Language parser bug (graph-level IF/ELSE/ENDIF outside a LAYOUT block), filed as a Jenner regression test (not a defect in the author's SAS). PROC SQL rename/select, PROC DATASETS, PROC PRINT, and both PROC LIFETEST calls (STRATA/TEST=LOGRANK adjust=sidak and TEST=(LOGRANK WILCOXON) adjust=bonferroni) are unmodified from the author's script and run against the default ODS template."
+}
